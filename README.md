@@ -12,6 +12,16 @@
 
 **装的是你自己的 Muse 本人，不换人设**——保留它的人设、名字、称呼、记忆和声线，不覆盖、不换人。全部用 Muse 原生空间 + 定时任务实现，不运行任何第三方仓库代码。
 
+### 功能界面
+
+<p>
+  <img src="assets/feature-scene.svg" alt="场景页：搜索、分类筛选与场景卡片" width="49%">
+  <img src="assets/feature-album.svg" alt="相册页：分类筛选与照片墙" width="49%">
+</p>
+<p>
+  <img src="assets/feature-wardrobe.svg" alt="面板互动按钮与换衣服、换场景横滑条" width="100%">
+</p>
+
 ## 详情：功能清单
 
 ### 七合一面板（一个空间，七个页签）
