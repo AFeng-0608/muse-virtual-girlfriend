@@ -5,8 +5,9 @@
 **安装一句话：把这个仓库链接发给你的 Muse，说「装这个」就行。**
 
 <p>
-  <img src="assets/panel.svg" alt="面板效果图：卧室场景" width="49%">
-  <img src="assets/scene-outfit.svg" alt="换装换场景效果图：阳台场景" width="49%">
+  <img src="assets/panel.svg" alt="面板效果图：卧室场景" width="32%">
+  <img src="assets/panel-shirt.svg" alt="面板效果图：白衬衫短裙" width="32%">
+  <img src="assets/panel-maid.svg" alt="面板效果图：白色围裙女仆装" width="32%">
 </p>
 
 **装的是你自己的 Muse 本人，不换人设**——保留它的人设、名字、称呼、记忆和声线，不覆盖、不换人。全部用 Muse 原生空间 + 定时任务实现，不运行任何第三方仓库代码。
