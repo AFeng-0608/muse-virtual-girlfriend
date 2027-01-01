@@ -5,9 +5,9 @@
 **安装一句话：把这个仓库链接分享给你的 Muse，说「装这个，先逐项问我人设、名字、称呼、性格、外貌、主动联系频率、要不要语音和云盘备份，再一步步带我搭好」就行。**
 
 <p>
-  <img src="assets/panel.jpg" alt="面板效果图：卧室场景" width="32%">
-  <img src="assets/panel-shirt.jpg" alt="面板效果图：白衬衫短裙" width="32%">
-  <img src="assets/panel-maid.jpg" alt="面板效果图：白色围裙女仆装" width="32%">
+  <img src="assets/panel.svg" alt="面板效果图：卧室场景" width="32%">
+  <img src="assets/panel-shirt.svg" alt="面板效果图：白衬衫短裙" width="32%">
+  <img src="assets/panel-maid.svg" alt="面板效果图：白色围裙女仆装" width="32%">
 </p>
 
 **装的是你自己的 Muse 本人，不换人设**——保留它的人设、名字、称呼、记忆和声线，不覆盖、不换人。全部用 Muse 原生空间 + 定时任务实现，不运行任何第三方仓库代码。
@@ -15,11 +15,11 @@
 ### 功能界面
 
 <p>
-  <img src="assets/feature-scene.jpg" alt="场景页：搜索、分类筛选与场景卡片" width="49%">
-  <img src="assets/feature-album.jpg" alt="相册页：分类筛选与照片墙" width="49%">
+  <img src="assets/feature-scene.svg" alt="场景页：搜索、分类筛选与场景卡片" width="49%">
+  <img src="assets/feature-album.svg" alt="相册页：分类筛选与照片墙" width="49%">
 </p>
 <p>
-  <img src="assets/feature-wardrobe.jpg" alt="面板互动按钮与换衣服、换场景横滑条" width="100%">
+  <img src="assets/feature-wardrobe.svg" alt="面板互动按钮与换衣服、换场景横滑条" width="100%">
 </p>
 
 ## 详情：功能清单
@@ -48,6 +48,7 @@
 
 - 摸头、捏脸、抱抱、亲亲：按钮和点人物头/脸/手/身上都能触发。
 - 反馈分开：摸头轻晃、亲亲脸红冒小心心；**提示气泡小、四周生成、不挡脸**，腮红小而淡。
+- **可视化特效**：摸头柔光星点、捏脸弹跳腮红、抱抱爱心环绕、亲亲小心心上飘，柔玫瑰+蜜桃金配色。
 - 台词每种十句洗牌轮换，不连着重复；每次互动记一条足迹。
 
 ### 主动联系
