@@ -45,7 +45,7 @@ Muse 虚拟女友陪伴系统 Skill。基于 Muse 原生空间（Space）与定�
 
 ### 面板
 
-| 卧室场景 | 白衬衫短裙 | 白色围裙女仆装 |
+| 卧室场景 | 白衬衫短裙 | 女仆装 |
 |---|---|---|
 | <img src="assets/panel.svg" alt="面板：卧室场景" width="100%"> | <img src="assets/panel-shirt.svg" alt="面板：白衬衫短裙" width="100%"> | <img src="assets/panel-maid.svg" alt="面板：白色围裙女仆装" width="100%"> |
 
