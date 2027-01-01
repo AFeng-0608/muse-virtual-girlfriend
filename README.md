@@ -24,6 +24,16 @@
   <img src="assets/feature-pose.svg" alt="姿势库：1439组" width="32%">
 </p>
 <p>
+  <img src="assets/feature-story.svg" alt="故事页功能展示：支线列表，点开带进度真续写" width="32%">
+  <img src="assets/feature-voice.svg" alt="声音页功能展示：双声线与语速音量温度参数" width="32%">
+  <img src="assets/feature-backup.svg" alt="备份页功能展示：云盘连接、上次真备份时间与自动备份计划" width="32%">
+</p>
+<p>
+  <img src="assets/feature-interact.svg" alt="互动功能展示：摸头捏脸抱抱亲亲，气泡与爱心特效不挡脸" width="32%">
+  <img src="assets/feature-proactive.svg" alt="主动联系功能展示：强度滑杆、时段、四开关与防重复看板" width="32%">
+  <img src="assets/feature-character.svg" alt="卧室图库功能展示：服装姿势角色卡人像四库切换，角色卡示例" width="32%">
+</p>
+<p>
   <img src="assets/feature-wardrobe.svg" alt="面板互动按钮与换衣服、换场景横滑条" width="100%">
 </p>
 
