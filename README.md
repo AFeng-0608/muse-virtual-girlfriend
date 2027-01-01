@@ -19,6 +19,11 @@
   <img src="assets/feature-album.svg" alt="相册页：分类筛选与照片墙" width="49%">
 </p>
 <p>
+  <img src="assets/feature-bedroom.svg" alt="卧室模式：夜里" width="32%">
+  <img src="assets/feature-costume.svg" alt="服装库：3224套" width="32%">
+  <img src="assets/feature-pose.svg" alt="姿势库：1439组" width="32%">
+</p>
+<p>
   <img src="assets/feature-wardrobe.svg" alt="面板互动按钮与换衣服、换场景横滑条" width="100%">
 </p>
 
